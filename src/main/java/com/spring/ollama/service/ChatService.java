@@ -1,9 +1,10 @@
 package com.spring.ollama.service;
 
-import org.springframework.stereotype.Service;
+import reactor.core.publisher.Flux;
 
-@Service
 public interface ChatService {
 
     String chatTemplate(String query);
+
+    Flux<String> streamTemplate(String q);
 }
